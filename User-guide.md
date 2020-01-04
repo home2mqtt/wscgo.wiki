@@ -2,8 +2,10 @@
 
 ## Install from repository
 
-TODO
-https://dl.bintray.com/balazsgrill/wscgo
+```
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 379CE192D401AB61
+echo "deb https://dl.bintray.com/balazsgrill/wscgo unstable main" | sudo tee -a /etc/apt/sources.list
+```
 
 ## Build from source
 
