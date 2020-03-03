@@ -125,6 +125,8 @@ Presented to Home assistant as a [binary sensor](https://www.home-assistant.io/i
 
 #### Shutter
 
+[Use case: Shutters](https://github.com/balazsgrill/wscgo/wiki/Use-case:-Shutters)
+
 | Paramerer | Unit | Description |
 | --- | --- | --- |
 | name | string | Device name |
