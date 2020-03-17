@@ -10,41 +10,14 @@ echo "deb https://dl.bintray.com/balazsgrill/wscgo unstable main" | sudo tee -a 
 sudo apt update
 ```
 
-Install appropriate package for target device:
+Install
+```
+sudo apt install wscgo
+```
+
+Install wiringpi binary and plugin for appropriate platform:
 * Orange Pi Zero: `sudo apt install wscgo-opiz`
 * Raspberry Pi Zero W: `sudo apt install wscgo-rpizw`
-
-## Build from source
-
-Dependencies:
-* Golang 1.12
-* `github.com/eclipse/paho.mqtt.golang v1.2.0`
-* `gopkg.in/ini.v1 v1.49.0`
-* wiringPi (see below)
-
-### Build for raspberry pi (raspbian)
-
-WiringPi can be installed via package manager
-
-```
-sudo apt install wirinpi
-git clone https://github.com/balazsgrill/wscgo.git
-cd wscgo
-go build cmd/wscgo
-```
-
-### Build for orange-pi zero (armbian)
-
-WiringPi for Orange pi zero can be built from source:
-
-```
-git clone https://github.com/balazsgrill/WiringOP-Zero.git
-cd WiringOP-Zero
-./build
-git clone https://github.com/balazsgrill/wscgo.git
-cd wscgo
-go build cmd/wscgo
-```
 
 ## Configuration
 
